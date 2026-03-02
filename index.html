@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subhakanta Muduli | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 3D floating background shapes -->
+  <div class="bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+    <div class="shape shape-6"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="#home" class="nav-logo">SM</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Subhakanta <span>Muduli</span></h1>
+        <p class="hero-tagline">B.Tech Student • Web Developer • Creative Designer</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="mailto:subhakantamuduli83@gmail.com" class="btn btn-outline">Email Me</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-card" id="profileCard">
+          <div class="profile-card-inner">
+            <div class="profile-image-wrap">
+              <img src="assets/profile.png" alt="Subhakanta Muduli" class="profile-img">
+              <div class="profile-glow"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <h2 class="section-title" data-text="About">About</h2>
+      <div class="about-grid">
+        <div class="about-card card-3d">
+          <p class="about-text">
+            Second-year B.Tech student with a strong foundation in web development (HTML, CSS, JavaScript) and programming (C++). 
+            I love building websites, editing videos and photos, and turning ideas into digital experiences.
+          </p>
+          <div class="skills">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>C++</span><span>Python</span>
+            <span>Video Editing</span><span>Photo Editing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section education">
+      <h2 class="section-title" data-text="Education">Education</h2>
+      <div class="edu-card card-3d">
+        <div class="edu-icon">🎓</div>
+        <h3>B.Tech in Electronics & Communication Engineering (ECE)</h3>
+        <p class="edu-school">KMBB College of Engineering and Technology</p>
+        <p class="edu-location">Bhubaneswar, India</p>
+        <p class="edu-date">Expected Graduation: 2028</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <h2 class="section-title" data-text="Contact">Contact</h2>
+      <p class="contact-intro">Reach out — I'd love to connect.</p>
+      
+      <div class="contact-grid">
+        <a href="tel:+918637255538" class="contact-item card-3d">
+          <span class="contact-icon">📞</span>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91 8637255538</span>
+        </a>
+        <a href="mailto:subhakantamuduli83@gmail.com" class="contact-item card-3d">
+          <span class="contact-icon">✉️</span>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">subhakantamuduli83@gmail.com</span>
+        </a>
+        <a href="https://www.instagram.com/offfx_sibus_?igsh=MXJndW1qZ2E1NGUyZg==" target="_blank" rel="noopener" class="contact-item card-3d">
+          <span class="contact-icon">📷</span>
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@offfx_sibus_</span>
+        </a>
+        <a href="https://www.linkedin.com/in/subhakanta-muduli-6b94842b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener" class="contact-item card-3d">
+          <span class="contact-icon">💼</span>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">Connect on LinkedIn</span>
+        </a>
+      </div>
+
+      <div class="quick-contact">
+        <a href="mailto:subhakantamuduli83@gmail.com" class="btn btn-primary btn-large">Send Email</a>
+        <a href="tel:+918637255538" class="btn btn-outline btn-large">Call Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Subhakanta Muduli. Made with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
